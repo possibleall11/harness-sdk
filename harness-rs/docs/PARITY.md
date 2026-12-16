@@ -124,6 +124,15 @@ Tool specs are also checked byte for byte against the TS-written `strands-rs/con
     on OpenAI" and "keeps none and minimal for default OpenAI models"
     (`resolves_gpt_6_effort_without_none_or_minimal_on_openai`, `keeps_none_and_minimal_for_default_openai_models`);
     these are ported and not counted until the pin moves
+  - Also after the pin, [#5181](https://github.com/strands-agents/harness-sdk/pull/5181) adds "uses the Nova 2 Bedrock
+    reasoning config" and "keeps Nova 1 on Bedrock without thinking levels"
+    (`uses_the_nova_2_bedrock_reasoning_config`, `keeps_nova_1_on_bedrock_without_thinking_levels`),
+    [#6708](https://github.com/strands-agents/harness-sdk/pull/6708) adds "maps %s to the small regional summarizer %s"
+    (`maps_amazon_and_mistral_families_to_their_small_regional_summarizers`),
+    [#5709](https://github.com/strands-agents/harness-sdk/pull/5709) adds "disables tool-result media for Grok on Bedrock
+    Converse" (`disables_tool_result_media_for_grok_on_bedrock_converse`), and
+    [#7054](https://github.com/strands-agents/harness-sdk/pull/7054) adds `gpt-6.3-astra` to the GPT-6 OpenAI case; these
+    are ported and not counted until the pin moves
 
 ### `model-info.test.ts`
 
